@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-multipart
+pdfplumber
+scikit-learn
+openai
+python-dotenv
+numpy
+asyncpg
+python-jose[cryptography]
+passlib[bcrypt]
